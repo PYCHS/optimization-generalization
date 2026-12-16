@@ -1,0 +1,10 @@
+{
+  "python": "3.13.1",
+  "platform": "Darwin",
+  "machine": "arm64",
+  "torch": "2.15.0",
+  "numpy": "2.5.5",
+  "device": "cpu",
+  "workers": 3,
+  "torch_threads_per_worker": 1
+}
