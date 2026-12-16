@@ -1,0 +1,18 @@
+{
+  "dataset": "Fashion-MNIST",
+  "split_seed": 189,
+  "train_per_class": 1200,
+  "validation_per_class": 500,
+  "noise_rates": [0.0, 0.2],
+  "dropout_rates": [0.0, 0.3],
+  "hidden": [256, 128],
+  "epochs": 40,
+  "batch_size": 256,
+  "momentum": 0.9,
+  "learning_rates": {
+    "sgd": [0.01, 0.03, 0.1],
+    "adam": [0.0003, 0.001, 0.003]
+  },
+  "tuning_seeds": [11, 23],
+  "evaluation_seeds": [101, 103, 107, 109, 113, 127, 131, 137]
+}
